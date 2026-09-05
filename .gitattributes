@@ -1,0 +1,5 @@
+# Assets are byte-addressed by SHA-256; never convert their line endings.
+* -text
+*.md text eol=lf
+assets.json text eol=lf
+.gitattributes text eol=lf
