@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "files": {
+    "datasheets/mini/originals/retroSoC-mini-block-diagram.svg": "4320482a49e8a70332e45730f656b4f5235aa7a0bf4cc0b0431141595097c679",
+    "datasheets/mini/originals/retroSoC-Product-Series.svg": "f64e413c92a75dc259ee56c43dad302035459a7c874e6cf0c54dac1a02d1f57b",
+    "datasheets/mini/originals/retroSoC-Roadmap.svg": "e26cbfa6a0106c304ddf1895dc49f9baf639638258d8d75d01e51e455c312d54",
+    "fonts/fira-code/FiraCodeNerdFont-Regular.ttf": "04923cf3e044220532b321cf436fc3d30b4b418910263036304004f6e5f02bb6",
+    "fonts/fira-code/NERD-FONTS-LICENSE.txt": "1f6ad4edae6479aaace3112ede5279a23284ae54b2a34db66357aef5f64df160",
+    "fonts/fira-code/OFL.txt": "1d41e10031ab125302780a05ec4c91d218e47db0c7e37cf315cce5e608cdc25c",
+    "fonts/inter/Inter-Italic-VariableFont_opsz,wght.ttf": "6136f73372fedc37b80fd1a8ec3e21734073ff17376f3672718f186779672e7a",
+    "fonts/inter/Inter-VariableFont_opsz,wght.ttf": "0be2399ea925f1f83ff974764761da9860ec50742ed29a5d4c1ffd0c5c7ac3a8",
+    "fonts/inter/OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "LICENSE": "2d1f849bcfa2dcaafccfa9113bf4e6e53b124e52025a6c619475459d015931f9"
+  }
+}
