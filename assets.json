@@ -10,6 +10,8 @@
     "fonts/inter/Inter-Italic-VariableFont_opsz,wght.ttf": "6136f73372fedc37b80fd1a8ec3e21734073ff17376f3672718f186779672e7a",
     "fonts/inter/Inter-VariableFont_opsz,wght.ttf": "0be2399ea925f1f83ff974764761da9860ec50742ed29a5d4c1ffd0c5c7ac3a8",
     "fonts/inter/OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
-    "LICENSE": "2d1f849bcfa2dcaafccfa9113bf4e6e53b124e52025a6c619475459d015931f9"
+    "LICENSE": "2d1f849bcfa2dcaafccfa9113bf4e6e53b124e52025a6c619475459d015931f9",
+    "fonts/noto-sans-cjk/NotoSansCJKsc-Bold.otf": "b5f0d1a190a7f9b43c310a8850630af12553df32c4c050543f9059732d9b4c0a",
+    "fonts/noto-sans-cjk/OFL.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
   }
 }

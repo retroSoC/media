@@ -10,6 +10,9 @@ exact commit in its dependency lock.
   italic fonts, copied byte-for-byte from the maintainer's installed fonts.
 - `fonts/fira-code`: Fira Code 6.002, patched by Nerd Fonts 3.1.1, used only
   for ordinary monospace signal names and addresses.
+- `fonts/noto-sans-cjk`: Noto Sans CJK SC Bold 2.004 (SIL OFL 1.1), for the
+  Rill Chinese brand label; exact upstream revision and font hash are recorded
+  in that directory.
 - `datasheets/mini/originals`: three original, unmodified SVG illustrations
   retained for provenance. They describe the old design and are not current
   Mini architecture figures.
